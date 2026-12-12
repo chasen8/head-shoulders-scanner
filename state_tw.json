@@ -1,0 +1,1272 @@
+{
+ "patterns": {
+  "tpex|stock|1259|1d|2026-03-05T01:00:00Z|2026-06-30T01:00:00Z": {
+   "last_notified_at": "2026-11-19T08:03:00Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 80.51,
+   "status": "confirmed"
+  },
+  "tpex|stock|1259|1w|2026-02-02T01:00:00Z|2026-06-29T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 81.19,
+   "status": "confirmed"
+  },
+  "tpex|stock|1268|1w|2024-04-15T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 78.42,
+   "status": "forming"
+  },
+  "tpex|stock|1570|4h|2026-10-02T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 77.49,
+   "status": "forming"
+  },
+  "tpex|stock|1742|1w|2023-06-05T01:00:00Z|2025-12-01T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 78.07,
+   "status": "watchlist"
+  },
+  "tpex|stock|2643|1d|2025-10-13T01:00:00Z|2026-07-22T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 71.48,
+   "status": "watchlist"
+  },
+  "tpex|stock|2643|1w|2025-10-13T01:00:00Z|2026-07-20T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 71.4,
+   "status": "forming"
+  },
+  "tpex|stock|2724|4h|2026-07-16T01:00:00Z|2026-08-26T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-02T22:11:28Z",
+   "notified_status": "watchlist",
+   "score": 52.76,
+   "status": "watchlist"
+  },
+  "tpex|stock|2756|4h|2026-06-08T01:00:00Z|2026-08-06T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-02T02:11:13Z",
+   "notified_status": "confirmed",
+   "score": 72.99,
+   "status": "confirmed"
+  },
+  "tpex|stock|2937|4h|2026-06-05T01:00:00Z|2026-07-30T01:00:00Z": {
+   "last_notified_at": "2026-12-04T01:38:03Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "watchlist",
+   "score": 83.22,
+   "status": "watchlist"
+  },
+  "tpex|stock|3115|1d|2026-07-20T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-10T22:34:33Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 50.78,
+   "status": "watchlist"
+  },
+  "tpex|stock|3227|4h|2026-08-25T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 82.93,
+   "status": "forming"
+  },
+  "tpex|stock|3303|1w|2024-10-07T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-10-19T09:52:32Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 47.78,
+   "status": "forming"
+  },
+  "tpex|stock|3349|4h|2026-09-24T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 79.54,
+   "status": "watchlist"
+  },
+  "tpex|stock|3546|1d|2025-11-17T01:00:00Z|2026-03-09T01:00:00Z": {
+   "last_notified_at": "2026-10-21T19:41:22Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "watchlist",
+   "score": 77.38,
+   "status": "watchlist"
+  },
+  "tpex|stock|3546|1w|2025-06-09T01:00:00Z|2026-03-09T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 65.67,
+   "status": "confirmed"
+  },
+  "tpex|stock|3631|4h|2026-09-22T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 74.59,
+   "status": "forming"
+  },
+  "tpex|stock|3664|1w|2026-06-15T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "forming",
+   "score": 59.27,
+   "status": "forming"
+  },
+  "tpex|stock|4167|1w|2024-03-18T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 74.58,
+   "status": "forming"
+  },
+  "tpex|stock|4174|1w|2025-11-10T01:00:00Z|2026-08-31T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "confirmed",
+   "score": 77.57,
+   "status": "confirmed"
+  },
+  "tpex|stock|4530|1d|2026-10-05T01:00:00Z|2026-11-05T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-09T20:44:03Z",
+   "notified_status": "forming",
+   "score": 87.27,
+   "status": "forming"
+  },
+  "tpex|stock|4554|1d|2025-11-05T01:00:00Z|2026-03-09T01:00:00Z": {
+   "last_notified_at": "2026-11-02T15:55:45Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "forming",
+   "score": 39.65,
+   "status": "watchlist"
+  },
+  "tpex|stock|4563|1d|2025-12-30T01:00:00Z|2026-07-29T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 75.25,
+   "status": "watchlist"
+  },
+  "tpex|stock|4563|1w|2025-12-29T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 75.21,
+   "status": "forming"
+  },
+  "tpex|stock|4702|1d|2025-11-11T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 73.54,
+   "status": "watchlist"
+  },
+  "tpex|stock|4711|1d|2024-08-21T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 58.58,
+   "status": "watchlist"
+  },
+  "tpex|stock|4744|1d|2026-09-11T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 70.26,
+   "status": "forming"
+  },
+  "tpex|stock|4744|4h|2026-09-24T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "forming",
+   "score": 71.32,
+   "status": "forming"
+  },
+  "tpex|stock|4909|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 72.73,
+   "status": "forming"
+  },
+  "tpex|stock|5016|4h|2026-10-19T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 85.28,
+   "status": "forming"
+  },
+  "tpex|stock|5202|1w|2025-04-07T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 50.45,
+   "status": "forming"
+  },
+  "tpex|stock|5324|1w|2025-06-09T01:00:00Z|2026-03-09T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 89.46,
+   "status": "watchlist"
+  },
+  "tpex|stock|5351|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 53.99,
+   "status": "forming"
+  },
+  "tpex|stock|5351|4h|2026-10-22T05:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "watchlist",
+   "score": 81.33,
+   "status": "watchlist"
+  },
+  "tpex|stock|5455|1w|2025-07-28T01:00:00Z|2026-03-30T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 82.05,
+   "status": "forming"
+  },
+  "tpex|stock|5457|1d|2026-06-08T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": null,
+   "score": 40.0,
+   "status": "forming"
+  },
+  "tpex|stock|5457|4h|2026-06-11T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": null,
+   "score": 47.94,
+   "status": "forming"
+  },
+  "tpex|stock|5460|1d|2024-08-05T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 71.05,
+   "status": "watchlist"
+  },
+  "tpex|stock|5460|1w|2024-08-05T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 61.23,
+   "status": "forming"
+  },
+  "tpex|stock|5481|4h|2026-09-08T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 65.02,
+   "status": "forming"
+  },
+  "tpex|stock|5548|4h|2026-06-05T01:00:00Z|2026-11-02T01:00:00Z": {
+   "last_notified_at": "2026-11-26T09:02:40Z",
+   "last_seen": "2026-11-30T19:09:30Z",
+   "notified_status": "confirmed",
+   "score": 71.33,
+   "status": "confirmed"
+  },
+  "tpex|stock|5603|4h|2026-10-06T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 65.61,
+   "status": "forming"
+  },
+  "tpex|stock|6028|1d|2026-02-25T01:00:00Z|2026-06-25T01:00:00Z": {
+   "last_notified_at": "2026-11-13T07:21:44Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "watchlist",
+   "score": 81.86,
+   "status": "watchlist"
+  },
+  "tpex|stock|6028|1w|2026-01-26T01:00:00Z|2026-04-27T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 58.25,
+   "status": "watchlist"
+  },
+  "tpex|stock|6103|4h|2025-12-02T01:00:00Z|2026-08-20T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": null,
+   "score": 37.73,
+   "status": "watchlist"
+  },
+  "tpex|stock|6130|1d|2026-07-29T01:00:00Z|2026-10-30T01:00:00Z": {
+   "last_notified_at": "2026-12-02T22:11:28Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 66.25,
+   "status": "forming"
+  },
+  "tpex|stock|6130|4h|2026-07-29T01:00:00Z|2026-10-30T01:00:00Z": {
+   "last_notified_at": "2026-11-17T08:37:11Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 66.27,
+   "status": "watchlist"
+  },
+  "tpex|stock|6146|1w|2023-10-30T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-10-19T09:52:32Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 56.5,
+   "status": "watchlist"
+  },
+  "tpex|stock|6148|1w|2025-07-28T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 52.94,
+   "status": "forming"
+  },
+  "tpex|stock|6241|1w|2024-08-05T01:00:00Z|2026-05-11T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": null,
+   "score": 40.33,
+   "status": "forming"
+  },
+  "tpex|stock|6263|1w|2024-08-05T01:00:00Z|2026-02-02T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 68.53,
+   "status": "forming"
+  },
+  "tpex|stock|6264|4h|2026-09-16T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 79.7,
+   "status": "forming"
+  },
+  "tpex|stock|6284|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-09T20:44:03Z",
+   "notified_status": "watchlist",
+   "score": 62.59,
+   "status": "watchlist"
+  },
+  "tpex|stock|6470|1d|2025-04-22T01:00:00Z|2025-10-13T01:00:00Z": {
+   "last_notified_at": "2026-10-19T09:52:32Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 51.93,
+   "status": "watchlist"
+  },
+  "tpex|stock|6516|1d|2026-07-30T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "confirmed",
+   "score": 75.09,
+   "status": "confirmed"
+  },
+  "tpex|stock|6516|1w|2026-07-27T01:00:00Z|2026-11-02T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 70.9,
+   "status": "forming"
+  },
+  "tpex|stock|6516|4h|2026-07-30T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-26T09:02:40Z",
+   "last_seen": "2026-12-02T02:11:13Z",
+   "notified_status": "confirmed",
+   "score": 75.16,
+   "status": "confirmed"
+  },
+  "tpex|stock|6620|1w|2025-08-18T01:00:00Z|2026-06-08T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 56.26,
+   "status": "forming"
+  },
+  "tpex|stock|6785|4h|2026-09-15T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 67.75,
+   "status": "forming"
+  },
+  "tpex|stock|6843|1d|2026-06-12T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 54.51,
+   "status": "watchlist"
+  },
+  "tpex|stock|6843|4h|2026-06-12T05:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-24T10:34:57Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 54.84,
+   "status": "watchlist"
+  },
+  "tpex|stock|6922|1w|2025-08-04T01:00:00Z|2026-03-09T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 75.61,
+   "status": "watchlist"
+  },
+  "tpex|stock|6967|1w|2023-10-23T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 68.75,
+   "status": "forming"
+  },
+  "tpex|stock|7584|1d|2025-04-09T01:00:00Z|2026-05-28T01:00:00Z": {
+   "last_notified_at": "2026-12-02T02:11:13Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "forming",
+   "score": 60.56,
+   "status": "forming"
+  },
+  "tpex|stock|7584|1d|2025-09-01T01:00:00Z|2026-05-28T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 62.66,
+   "status": "forming"
+  },
+  "tpex|stock|8048|4h|2026-09-23T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 70.12,
+   "status": "watchlist"
+  },
+  "tpex|stock|8291|1d|2026-07-15T01:00:00Z|2026-10-20T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": null,
+   "score": 39.1,
+   "status": "forming"
+  },
+  "tpex|stock|8291|4h|2026-07-16T01:00:00Z|2026-10-20T01:00:00Z": {
+   "last_notified_at": "2026-12-04T01:38:03Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "forming",
+   "score": 53.02,
+   "status": "forming"
+  },
+  "tpex|stock|8299|1d|2026-09-15T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 52.06,
+   "status": "forming"
+  },
+  "tpex|stock|8299|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 77.43,
+   "status": "forming"
+  },
+  "tpex|stock|8416|1w|2024-11-11T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 73.84,
+   "status": "forming"
+  },
+  "tpex|stock|8905|4h|2026-03-24T01:00:00Z|2026-07-30T05:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 82.6,
+   "status": "watchlist"
+  },
+  "twse|stock|1101|1w|2025-01-13T01:00:00Z|2025-11-17T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 64.63,
+   "status": "forming"
+  },
+  "twse|stock|1110|4h|2026-10-06T05:00:00Z|2026-11-25T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 68.45,
+   "status": "forming"
+  },
+  "twse|stock|1203|4h|2026-09-15T01:00:00Z|2026-11-25T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 62.25,
+   "status": "forming"
+  },
+  "twse|stock|1213|1d|2026-08-24T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 81.13,
+   "status": "watchlist"
+  },
+  "twse|stock|1213|4h|2026-08-24T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 81.31,
+   "status": "watchlist"
+  },
+  "twse|stock|1341|1w|2025-04-07T01:00:00Z|2025-09-08T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 68.15,
+   "status": "confirmed"
+  },
+  "twse|stock|1342|1w|2024-02-12T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 55.29,
+   "status": "watchlist"
+  },
+  "twse|stock|1402|1d|2026-02-02T01:00:00Z|2026-05-28T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 59.79,
+   "status": "forming"
+  },
+  "twse|stock|1402|1w|2026-02-02T01:00:00Z|2026-05-25T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 59.78,
+   "status": "forming"
+  },
+  "twse|stock|1414|1w|2026-01-12T01:00:00Z|2026-05-25T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 70.74,
+   "status": "watchlist"
+  },
+  "twse|stock|1438|4h|2026-06-23T01:00:00Z|2026-07-20T01:00:00Z": {
+   "last_notified_at": "2026-12-01T16:40:20Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "forming",
+   "score": 63.97,
+   "status": "forming"
+  },
+  "twse|stock|1439|1d|2025-12-16T01:00:00Z|2026-07-01T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 73.32,
+   "status": "watchlist"
+  },
+  "twse|stock|1439|1w|2025-11-17T01:00:00Z|2026-06-29T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 76.02,
+   "status": "forming"
+  },
+  "twse|stock|1454|4h|2026-06-01T01:00:00Z|2026-11-09T05:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 54.4,
+   "status": "forming"
+  },
+  "twse|stock|1456|1d|2026-03-31T01:00:00Z|2026-06-01T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 62.46,
+   "status": "watchlist"
+  },
+  "twse|stock|1456|4h|2026-03-31T05:00:00Z|2026-06-01T01:00:00Z": {
+   "last_notified_at": "2026-11-25T09:15:14Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "watchlist",
+   "score": 65.64,
+   "status": "watchlist"
+  },
+  "twse|stock|1456|4h|2026-10-22T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 61.58,
+   "status": "forming"
+  },
+  "twse|stock|1470|1w|2026-01-19T01:00:00Z|2026-05-18T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "confirmed",
+   "score": 83.84,
+   "status": "confirmed"
+  },
+  "twse|stock|1476|1d|2026-02-02T01:00:00Z|2026-09-30T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 86.71,
+   "status": "watchlist"
+  },
+  "twse|stock|1513|1w|2024-05-20T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 53.85,
+   "status": "forming"
+  },
+  "twse|stock|1524|4h|2026-10-06T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 70.91,
+   "status": "forming"
+  },
+  "twse|stock|1525|1d|2024-05-23T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-13T07:21:44Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "watchlist",
+   "score": 52.15,
+   "status": "watchlist"
+  },
+  "twse|stock|1525|1w|2024-04-15T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 66.3,
+   "status": "forming"
+  },
+  "twse|stock|1530|4h|2026-10-06T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 78.8,
+   "status": "forming"
+  },
+  "twse|stock|1558|1w|2024-08-05T01:00:00Z|2026-07-20T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 63.58,
+   "status": "forming"
+  },
+  "twse|stock|1583|1d|2025-04-09T01:00:00Z|2025-11-21T01:00:00Z": {
+   "last_notified_at": "2026-12-02T22:11:28Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 50.01,
+   "status": "watchlist"
+  },
+  "twse|stock|1617|1w|2024-03-18T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": null,
+   "score": 33.35,
+   "status": "forming"
+  },
+  "twse|stock|1708|4h|2026-09-23T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 57.53,
+   "status": "forming"
+  },
+  "twse|stock|2031|1w|2025-01-13T01:00:00Z|2025-11-17T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 71.11,
+   "status": "watchlist"
+  },
+  "twse|stock|2107|1d|2025-04-22T01:00:00Z|2025-11-05T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 55.73,
+   "status": "watchlist"
+  },
+  "twse|stock|2114|1d|2025-02-10T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 69.47,
+   "status": "watchlist"
+  },
+  "twse|stock|2206|1w|2025-04-07T01:00:00Z|2026-04-20T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 76.95,
+   "status": "watchlist"
+  },
+  "twse|stock|2207|1d|2026-02-06T01:00:00Z|2026-06-16T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 86.26,
+   "status": "watchlist"
+  },
+  "twse|stock|2211|4h|2026-10-15T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-04T14:52:21Z",
+   "notified_status": "forming",
+   "score": 69.94,
+   "status": "forming"
+  },
+  "twse|stock|2321|1d|2025-10-15T01:00:00Z|2026-04-15T01:00:00Z": {
+   "last_notified_at": "2026-11-19T08:03:00Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "confirmed",
+   "score": 78.15,
+   "status": "confirmed"
+  },
+  "twse|stock|2321|4h|2025-08-28T05:00:00Z|2026-04-15T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "confirmed",
+   "score": 87.41,
+   "status": "confirmed"
+  },
+  "twse|stock|2321|4h|2025-09-05T01:00:00Z|2026-04-15T01:00:00Z": {
+   "last_notified_at": "2026-11-18T08:06:35Z",
+   "last_seen": "2026-12-04T14:52:21Z",
+   "notified_status": "confirmed",
+   "score": 83.02,
+   "status": "confirmed"
+  },
+  "twse|stock|2323|4h|2026-08-11T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 65.42,
+   "status": "forming"
+  },
+  "twse|stock|2323|4h|2026-10-12T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-03T07:07:00Z",
+   "last_seen": "2026-12-04T14:52:21Z",
+   "notified_status": "forming",
+   "score": 77.53,
+   "status": "forming"
+  },
+  "twse|stock|2367|1d|2026-09-15T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 53.5,
+   "status": "forming"
+  },
+  "twse|stock|2368|4h|2026-10-13T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-03T07:07:00Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "forming",
+   "score": 75.81,
+   "status": "forming"
+  },
+  "twse|stock|2383|4h|2026-10-01T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 50.94,
+   "status": "forming"
+  },
+  "twse|stock|2393|4h|2026-05-18T01:00:00Z|2026-08-04T01:00:00Z": {
+   "last_notified_at": "2026-11-10T07:55:13Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 50.65,
+   "status": "watchlist"
+  },
+  "twse|stock|2413|1d|2026-06-08T01:00:00Z|2026-07-30T01:00:00Z": {
+   "last_notified_at": "2026-12-02T02:11:13Z",
+   "last_seen": "2026-12-09T20:44:03Z",
+   "notified_status": "confirmed",
+   "score": 77.76,
+   "status": "confirmed"
+  },
+  "twse|stock|2413|1w|2026-04-27T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 73.66,
+   "status": "confirmed"
+  },
+  "twse|stock|2413|4h|2026-06-08T01:00:00Z|2026-07-30T05:00:00Z": {
+   "last_notified_at": "2026-12-01T16:40:20Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "confirmed",
+   "score": 77.78,
+   "status": "confirmed"
+  },
+  "twse|stock|2451|4h|2026-10-19T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-03T07:07:00Z",
+   "last_seen": "2026-12-04T14:52:21Z",
+   "notified_status": "forming",
+   "score": 65.06,
+   "status": "forming"
+  },
+  "twse|stock|2453|1d|2026-05-13T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 73.37,
+   "status": "forming"
+  },
+  "twse|stock|2464|1d|2026-08-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 54.81,
+   "status": "forming"
+  },
+  "twse|stock|2464|4h|2026-08-31T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 62.93,
+   "status": "watchlist"
+  },
+  "twse|stock|2485|1d|2026-09-24T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 59.84,
+   "status": "forming"
+  },
+  "twse|stock|2485|4h|2026-09-24T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 60.17,
+   "status": "forming"
+  },
+  "twse|stock|2524|4h|2026-10-20T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 79.42,
+   "status": "forming"
+  },
+  "twse|stock|2540|1d|2026-09-07T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 48.57,
+   "status": "watchlist"
+  },
+  "twse|stock|2606|1d|2025-02-04T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 60.72,
+   "status": "watchlist"
+  },
+  "twse|stock|2618|1d|2025-04-30T01:00:00Z|2026-03-10T01:00:00Z": {
+   "last_notified_at": "2026-11-05T14:47:32Z",
+   "last_seen": "2026-12-04T01:38:03Z",
+   "notified_status": "confirmed",
+   "score": 70.46,
+   "status": "confirmed"
+  },
+  "twse|stock|2836|1d|2024-06-21T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-13T07:21:44Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "watchlist",
+   "score": 73.98,
+   "status": "watchlist"
+  },
+  "twse|stock|2849|1w|2024-09-09T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 67.3,
+   "status": "forming"
+  },
+  "twse|stock|2923|1d|2026-07-24T01:00:00Z|2026-09-16T01:00:00Z": {
+   "last_notified_at": "2026-11-16T07:24:09Z",
+   "last_seen": "2026-12-02T02:11:13Z",
+   "notified_status": "forming",
+   "score": 77.0,
+   "status": "forming"
+  },
+  "twse|stock|3029|1d|2025-04-22T01:00:00Z|2026-04-07T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 68.49,
+   "status": "confirmed"
+  },
+  "twse|stock|3046|1w|2024-08-05T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 72.24,
+   "status": "forming"
+  },
+  "twse|stock|3055|4h|2026-10-27T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 75.66,
+   "status": "forming"
+  },
+  "twse|stock|3432|1w|2024-04-15T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-10-30T13:02:22Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 61.41,
+   "status": "forming"
+  },
+  "twse|stock|3543|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 72.25,
+   "status": "forming"
+  },
+  "twse|stock|3652|1w|2024-08-05T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": null,
+   "score": 39.59,
+   "status": "forming"
+  },
+  "twse|stock|3661|4h|2026-09-29T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-02T22:11:28Z",
+   "notified_status": "confirmed",
+   "score": 71.54,
+   "status": "confirmed"
+  },
+  "twse|stock|3705|1w|2025-07-07T01:00:00Z|2026-03-23T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 78.47,
+   "status": "forming"
+  },
+  "twse|stock|3715|1d|2026-06-08T01:00:00Z|2026-07-30T01:00:00Z": {
+   "last_notified_at": "2026-12-09T12:10:41Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 80.25,
+   "status": "forming"
+  },
+  "twse|stock|3715|4h|2026-06-11T01:00:00Z|2026-07-30T05:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 70.32,
+   "status": "watchlist"
+  },
+  "twse|stock|4439|1w|2025-08-11T01:00:00Z|2026-03-23T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 52.73,
+   "status": "forming"
+  },
+  "twse|stock|4540|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 72.68,
+   "status": "confirmed"
+  },
+  "twse|stock|4545|4h|2026-09-24T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-25T09:15:14Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 58.57,
+   "status": "watchlist"
+  },
+  "twse|stock|4571|1d|2024-11-29T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-10-19T09:52:32Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "watchlist",
+   "score": 53.36,
+   "status": "watchlist"
+  },
+  "twse|stock|4571|4h|2026-06-11T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "forming",
+   "score": 82.15,
+   "status": "forming"
+  },
+  "twse|stock|4576|4h|2026-09-04T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 92.99,
+   "status": "forming"
+  },
+  "twse|stock|4736|1w|2025-06-23T01:00:00Z|2025-10-13T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 67.93,
+   "status": "forming"
+  },
+  "twse|stock|4807|1d|2026-09-30T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 66.94,
+   "status": "forming"
+  },
+  "twse|stock|4807|4h|2026-09-30T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-23T08:18:47Z",
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": "forming",
+   "score": 66.76,
+   "status": "forming"
+  },
+  "twse|stock|4916|4h|2026-09-24T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-04T14:52:21Z",
+   "notified_status": "forming",
+   "score": 62.01,
+   "status": "forming"
+  },
+  "twse|stock|5007|1w|2023-04-24T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 79.99,
+   "status": "watchlist"
+  },
+  "twse|stock|5203|4h|2026-05-28T01:00:00Z|2026-11-20T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 76.62,
+   "status": "watchlist"
+  },
+  "twse|stock|5243|1d|2026-09-24T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": null,
+   "score": 49.11,
+   "status": "forming"
+  },
+  "twse|stock|5243|4h|2026-09-24T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": null,
+   "last_seen": "2026-12-10T22:34:33Z",
+   "notified_status": null,
+   "score": 49.55,
+   "status": "forming"
+  },
+  "twse|stock|5521|4h|2026-06-08T01:00:00Z|2026-08-03T01:00:00Z": {
+   "last_notified_at": "2026-12-07T09:03:48Z",
+   "last_seen": "2026-12-09T20:44:03Z",
+   "notified_status": "confirmed",
+   "score": 62.56,
+   "status": "confirmed"
+  },
+  "twse|stock|5522|1d|2024-11-27T01:00:00Z|2025-11-05T01:00:00Z": {
+   "last_notified_at": "2026-10-19T09:52:32Z",
+   "last_seen": "2026-12-07T19:13:09Z",
+   "notified_status": "watchlist",
+   "score": 45.45,
+   "status": "watchlist"
+  },
+  "twse|stock|5522|1w|2024-11-25T01:00:00Z|2025-11-03T01:00:00Z": {
+   "last_notified_at": "2026-10-30T13:02:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 44.17,
+   "status": "watchlist"
+  },
+  "twse|stock|5538|1w|2025-01-13T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-07T10:17:12Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 84.79,
+   "status": "forming"
+  },
+  "twse|stock|5607|1w|2023-06-12T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-20T07:54:54Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 72.19,
+   "status": "forming"
+  },
+  "twse|stock|6177|1d|2024-08-07T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-13T07:21:44Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 61.97,
+   "status": "watchlist"
+  },
+  "twse|stock|6177|1w|2024-08-05T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 62.0,
+   "status": "forming"
+  },
+  "twse|stock|6214|1d|2026-09-30T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 67.92,
+   "status": "forming"
+  },
+  "twse|stock|6269|1w|2026-05-18T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-11-13T07:21:44Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 53.9,
+   "status": "forming"
+  },
+  "twse|stock|6579|4h|2026-09-24T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 83.22,
+   "status": "forming"
+  },
+  "twse|stock|6581|1d|2025-03-11T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-12-02T22:11:28Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 71.43,
+   "status": "watchlist"
+  },
+  "twse|stock|6655|1d|2026-03-09T01:00:00Z|2026-08-19T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 63.74,
+   "status": "forming"
+  },
+  "twse|stock|6657|4h|2026-10-15T05:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-10T15:02:35Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "confirmed",
+   "score": 85.0,
+   "status": "confirmed"
+  },
+  "twse|stock|6669|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-02T22:11:28Z",
+   "last_seen": "2026-12-04T14:52:21Z",
+   "notified_status": "forming",
+   "score": 62.94,
+   "status": "forming"
+  },
+  "twse|stock|6695|1w|2024-05-20T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-11-13T07:21:44Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 68.24,
+   "status": "forming"
+  },
+  "twse|stock|6743|1w|2025-04-07T01:00:00Z|2026-03-30T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 73.35,
+   "status": "forming"
+  },
+  "twse|stock|6931|4h|2026-10-06T01:00:00Z|2026-11-20T05:00:00Z": {
+   "last_notified_at": "2026-12-04T14:52:21Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 72.22,
+   "status": "forming"
+  },
+  "twse|stock|6952|1w|2026-01-19T01:00:00Z|2026-07-27T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 76.61,
+   "status": "watchlist"
+  },
+  "twse|stock|7799|1w|2026-01-05T01:00:00Z|2026-05-18T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 82.91,
+   "status": "watchlist"
+  },
+  "twse|stock|8070|1d|2024-08-06T01:00:00Z|2025-04-09T01:00:00Z": {
+   "last_notified_at": "2026-11-27T09:13:16Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 51.96,
+   "status": "watchlist"
+  },
+  "twse|stock|8070|1w|2024-08-05T01:00:00Z|2025-04-07T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 51.9,
+   "status": "watchlist"
+  },
+  "twse|stock|8464|1w|2025-12-29T01:00:00Z|2026-05-25T01:00:00Z": {
+   "last_notified_at": "2026-11-06T14:25:30Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 79.54,
+   "status": "forming"
+  },
+  "twse|stock|8996|4h|2026-10-19T01:00:00Z|2026-11-23T01:00:00Z": {
+   "last_notified_at": "2026-12-08T11:25:25Z",
+   "last_seen": "2026-12-08T18:15:13Z",
+   "notified_status": "forming",
+   "score": 59.47,
+   "status": "forming"
+  },
+  "twse|stock|9935|1d|2026-07-29T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-30T09:08:45Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 87.38,
+   "status": "watchlist"
+  },
+  "twse|stock|9935|1w|2026-07-06T01:00:00Z|2026-11-02T01:00:00Z": {
+   "last_notified_at": "2026-12-11T15:53:22Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "forming",
+   "score": 65.63,
+   "status": "forming"
+  },
+  "twse|stock|9935|4h|2026-07-29T01:00:00Z|2026-11-06T01:00:00Z": {
+   "last_notified_at": "2026-11-25T09:15:14Z",
+   "last_seen": "2026-12-11T23:26:01Z",
+   "notified_status": "watchlist",
+   "score": 87.4,
+   "status": "watchlist"
+  }
+ },
+ "version": 2
+}
